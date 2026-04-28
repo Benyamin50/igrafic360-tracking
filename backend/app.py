@@ -19,6 +19,8 @@ from routes.tracking import tracking_bp
 from routes.pagos import pagos_bp
 from routes.middleware import rate_limit_middleware
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 app.config['JSON_AS_ASCII'] = False
 
